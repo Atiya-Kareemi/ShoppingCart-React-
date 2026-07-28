@@ -5,7 +5,7 @@ const ProductCard = ({ product,addtoCart }) => {
         <img src={product.thumbnail} alt={product.name} />
       </div>
       <div className="product-details">
-        <h3 className="product-name">{product.name}</h3>
+        <h3 className="product-name">{product.title}</h3>
         <p className="product-category">{product.category}</p>
         <p className="product-description">{product.description}</p>
         <div className="product-footer">
